@@ -55,3 +55,9 @@ Oceti-weave holds the relational dashboard and language docs. NAA holds runnable
 - `native_aios/scanner/` - bloom, extractors, metadata, ocr, redaction, substrate scanner
 - `native_aios/persistence/schema.sql` - additive schema
 - `native_aios/tests/test_extractors.py` - extractor tests
+- `native_aios/kernel.md` - Native AIOS kernel, sanitized
+- `native_aios/agents/` - autobot_mediator, council_loader, council_router, e8_projection, nexus_catalyst
+- `native_aios/bin/` - aios, quickbot, mediator, substrate-scan wrappers
+- `native_aios/config/` - aios_config, scan_roots, terminology_canon
+- `native_aios/daemons/` - timers and README
+- `native_aios/tests/fixtures/sample.md` - extractor test fixture
