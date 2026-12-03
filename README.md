@@ -21,7 +21,7 @@ Autonomy, infrastructure and deployment patterns. Shell plus Python for local au
 - `Common_Ground_Framework.md` - common ground framework
 - `coherence-metrics.md` - coherence metrics
 - `schema/` - affordance field schema, pergola affordances
-- `docs/` - technical docs: ASDK terminology, council audit, dev workflow, docker setup, autonomy readme, system of systems manifesto
+- `docs/` - technical docs: ASDK terminology, council audit, dev workflow, docker setup, autonomy readme, system of systems manifesto, eternal weave analyses
 
 ## What is not here
 
