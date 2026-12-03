@@ -20,6 +20,8 @@ Autonomy, infrastructure and deployment patterns. Shell plus Python for local au
 - `dahlia.v2.Modelfile` - Dahlia v2, Gemma base, sanitized base model
 - `dahlia.Modelfile.fixed` - Dahlia fixed, Gemma native turn format, LICENSE copied from original
 - `native_aios/lib/agape_guard.py` - NEVER_FORCING gatekeeper, stdlib only
+- `native_aios/agents/agent_registry.json` - agent registry, mutates flags, fail closed
+- `native_aios/bin/doctor` - schema gate, refuses without guard pass
 - `Common_Ground_Framework.md` - common ground framework
 - `coherence-metrics.md` - coherence metrics
 - `schema/` - affordance field schema, pergola affordances
