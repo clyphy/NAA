@@ -49,3 +49,4 @@ Oceti-weave holds the relational dashboard and language docs. NAA holds runnable
 
 - `ARCHITECTURE.md` - Loom / Pergola architecture, sanitized
 - `docs/github.md` - GitHub connector setup
+- `docs/SKILL3.md` - AI tools setup skill, MCP and Claude Desktop
