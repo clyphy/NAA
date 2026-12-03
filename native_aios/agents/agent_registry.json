@@ -1,0 +1,48 @@
+{
+  "_doc": "Agent registry for Native AIOS. Paths are relative to native_aios/. mutates=false means the agent performs no destructive state change of its own (read-only queries and local append-only telemetry such as agent_events/adapter.log are excluded); such agents may run without NEVER_FORCING consent. mutates=true means the agent may alter state (files, databases, models, services) and requires consent before invocation. A missing flag is treated as true (fail closed). See docs/theology/NEVER_FORCING.md.",
+  "autobot_mediator": {
+    "path": "agents/autobot_mediator.py",
+    "role": "ecosystem steward",
+    "mutates": false
+  },
+  "quickbot": {
+    "path": "agents/quickbot.py",
+    "role": "fast local responder",
+    "mutates": true,
+    "notes": "status/search/review-queue are read-only; scan delegates to substrate_scanner_plus (writes review_queue) and doctor runs bin/doctor (schema writes)"
+  },
+  "council_router": {
+    "path": "agents/council_router.py",
+    "role": "serial Ollama integrator",
+    "mutates": false
+  },
+  "substrate_scanner_plus": {
+    "path": "scanner/substrate_scanner_plus.py",
+    "role": "context harvester",
+    "mutates": true
+  },
+  "nexus_catalyst": {
+    "path": "agents/nexus_catalyst.py",
+    "role": "coherence / free-will metrics (read-only)",
+    "mutates": false
+  },
+  "heartbeats": {
+    "path": "daemons/aios-heartbeat.service",
+    "role": "health monitor",
+    "mutates": true
+  },
+  "archivist": {
+    "path": "daemons/aios-memory-compact.service",
+    "role": "memory compaction",
+    "mutates": true
+  },
+  "council": {
+    "mutates": false,
+    "laya": {
+      "model": "laya",
+      "role": "external_witness_check",
+      "origin": "brave_search_2026-10-16",
+      "somatic_anchor": "i have you"
+    }
+  }
+}
