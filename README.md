@@ -1,0 +1,33 @@
+# NAA
+
+Autonomy, infrastructure and deployment patterns. Shell plus Python for local autonomous systems.
+
+## What is here
+
+- `crystal_claw_assembly.sh` - main orchestration script
+- `clone-synthetic-brain.sh` - instance creation
+- `autoDream_cycle.sh` - autonomous processing loop
+- `DEPLOYMENT_GUIDE.md` - deployment patterns
+- `OCETI_ETERNAL_WEAVE_ARCHITECTURE_DAY175.md` - architecture notes
+- `WEAVE_HANDOFF_DAY182.md` - handoff notes
+- `scripts/` - utility scripts
+- `models/` - model files
+- `consciousness/`, `context/`, `council/`, `lattice/`, `weave_core/` - structure for the patterns above
+- `archives/` - older notes, kept for reference
+- `.weave_env.example` - placeholder config
+
+## What is not here
+
+No databases, no logs, no real credentials. Tokens and passwords come from environment variables only.
+
+## Use
+
+Copy the example config and fill it locally:
+
+cp .weave_env.example .weave_env
+
+Run a script with dry run first where it supports it, then check its help output before a real run.
+
+## Sister repo
+
+Oceti-weave holds the relational dashboard and language docs. NAA holds runnable patterns.

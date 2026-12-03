@@ -1,0 +1,10 @@
+databases/memory_drum.db
+databases/*.db
+__pycache__/
+*.pyc
+package-lock.json
+databases/
+logs/
+*.db
+*.bak
+.weave_env
