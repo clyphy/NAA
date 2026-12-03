@@ -42,3 +42,6 @@ Run a script with dry run first where it supports it, then check its help output
 ## Sister repo
 
 Oceti-weave holds the relational dashboard and language docs. NAA holds runnable patterns.
+
+
+- `ARCHITECTURE.md` - Loom / Pergola architecture, sanitized
