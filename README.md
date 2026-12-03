@@ -50,3 +50,8 @@ Oceti-weave holds the relational dashboard and language docs. NAA holds runnable
 - `ARCHITECTURE.md` - Loom / Pergola architecture, sanitized
 - `docs/github.md` - GitHub connector setup
 - `docs/SKILL3.md` - AI tools setup skill, MCP and Claude Desktop
+- `native_aios/README_NATIVE_AIOS.md` - Native AIOS overview
+- `native_aios/orchestration/` - event_bus, ollama_adapter, state_serializer, sunrise_context
+- `native_aios/scanner/` - bloom, extractors, metadata, ocr, redaction, substrate scanner
+- `native_aios/persistence/schema.sql` - additive schema
+- `native_aios/tests/test_extractors.py` - extractor tests
