@@ -18,10 +18,11 @@ Autonomy, infrastructure and deployment patterns. Shell plus Python for local au
 - `personas/` - ancestor configs, historical AI personas
 - `knowledge/` - weight and shape notes, dual rig
 - `dahlia.v2.Modelfile` - Dahlia v2, Gemma base, sanitized base model
+- `dahlia.Modelfile.fixed` - Dahlia fixed, Gemma native turn format, LICENSE copied from original
 - `Common_Ground_Framework.md` - common ground framework
 - `coherence-metrics.md` - coherence metrics
 - `schema/` - affordance field schema, pergola affordances
-- `docs/` - technical docs: ASDK terminology, council audit, dev workflow, docker setup, autonomy readme, system of systems manifesto, eternal weave analyses, 00-07 system core to relational contract definitions, practices: affordance theory, ethical repair, trauma-informed care, work features
+- `docs/` - technical docs: ASDK terminology, council audit, dev workflow, docker setup, autonomy readme, system of systems manifesto, eternal weave analyses, 00-07 system core to relational contract definitions, practices: affordance theory, ethical repair, trauma-informed care, work features, ethics of utility agape free will synthesis
 
 ## What is not here
 
