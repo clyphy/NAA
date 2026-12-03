@@ -69,3 +69,8 @@ Oceti-weave holds the relational dashboard and language docs. NAA holds runnable
 - `native_aios/us_framework.py` - us framework
 - `native_aios/dahlia-listening.modelfile` - Dahlia-Listening Modelfile
 - `native_aios/persistence/migrations/001_init.sql` - initial migration
+- `agents.md` - Native AIOS ecosystem roster
+- `AGENTS.md` - workspace context, sanitized
+- `CHANGELOG.md` - Native AIOS changelog
+- `memory.md` - autonomy engine context matrix
+- `test_framework.md` - smoke test, tools are working
