@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# wb — weave bridge · the single writer into aios_core.blooms
+# NAA · weaver
+# usage:
+#   wb pulse <coherence 0..1> [note ...]   → drum_blooms   (score = L_value)
+#   wb delta <dL> [note ...]               → dual_blooms   (dL = L_coefficient)
+#   wb last                                → 12 most recent blooms
+#   wb read <view>                         → read a weave view (default drum_blooms)
+set -euo pipefail
+DB="${AIOS_DB:-$HOME/projects/entwinement/core/NAA/native_aios/persistence/aios_core.db}"
+
+esc() { printf "%s" "$1" | sed "s/'/''/g"; }
+num() { [[ "$1" =~ ^-?[0-9]+([.][0-9]+)?$ ]] || { echo "wb: '$1' is not numeric" >&2; exit 2; }; }
+
+cmd="${1:-}"; shift || true
+case "$cmd" in
+  pulse)
+    coh="${1:?usage: wb pulse <coherence 0..1> [note ...]}"
+    shift || true; num "$coh"
+    sqlite3 "$DB" "INSERT INTO blooms(content,trigger,score,promoted_at) VALUES('$(esc "$*")','wb.pulse',$coh,datetime('now'));"
+    echo "✓ pulse · L=$coh" ;;
+  delta)
+    dl="${1:?usage: wb delta <dL> [note ...]}"
+    shift || true; num "$dl"
+    sqlite3 "$DB" "INSERT INTO blooms(content,trigger,dL,promoted_at) VALUES('$(esc "$*")','wb.delta',$dl,datetime('now'));"
+    echo "✓ delta · Δ=$dl" ;;
+  last)
+    sqlite3 -column -header "$DB" "SELECT id,promoted_at,trigger,score,dL,substr(content,1,50) AS content FROM blooms ORDER BY id DESC LIMIT 12;" ;;
+  read)
+    sqlite3 -column -header "$DB" "SELECT * FROM ${2:-drum_blooms} LIMIT 10;" ;;
+  *) echo "usage: wb pulse <coherence> [note] | wb delta <dL> [note] | wb last | wb read <view>" >&2; exit 2 ;;
+esac

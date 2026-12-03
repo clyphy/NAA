@@ -1,0 +1,10 @@
+[Unit]
+Description=Oceti Native AIOS heartbeat
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=NAA working tree/native_aios/bin/aios doctor
+Environment=AIOS_NATIVE=NAA working tree/native_aios AIOS_ROOT=NAA working tree
+StandardOutput=append:NAA working tree/native_aios/logs/heartbeat.log
+StandardError=append:NAA working tree/native_aios/logs/heartbeat.log
