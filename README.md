@@ -19,6 +19,7 @@ Autonomy, infrastructure and deployment patterns. Shell plus Python for local au
 - `knowledge/` - weight and shape notes, dual rig
 - `dahlia.v2.Modelfile` - Dahlia v2, Gemma base, sanitized base model
 - `dahlia.Modelfile.fixed` - Dahlia fixed, Gemma native turn format, LICENSE copied from original
+- `native_aios/lib/agape_guard.py` - NEVER_FORCING gatekeeper, stdlib only
 - `Common_Ground_Framework.md` - common ground framework
 - `coherence-metrics.md` - coherence metrics
 - `schema/` - affordance field schema, pergola affordances
