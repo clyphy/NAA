@@ -22,6 +22,9 @@ Autonomy, infrastructure and deployment patterns. Shell plus Python for local au
 - `native_aios/lib/agape_guard.py` - NEVER_FORCING gatekeeper, stdlib only
 - `native_aios/agents/agent_registry.json` - agent registry, mutates flags, fail closed
 - `native_aios/bin/doctor` - schema gate, refuses without guard pass
+- `native_aios/orchestration/adapters.py` - defensive capability to script adapters, guarded
+- `native_aios/paths.py` - shared path resolver for Native AIOS
+- `native_aios/config/existing_script_registry.json` - capability to candidate scripts
 - `Common_Ground_Framework.md` - common ground framework
 - `coherence-metrics.md` - coherence metrics
 - `schema/` - affordance field schema, pergola affordances
