@@ -15,6 +15,13 @@ Autonomy, infrastructure and deployment patterns. Shell plus Python for local au
 - `consciousness/`, `context/`, `council/`, `lattice/`, `weave_core/` - structure for the patterns above
 - `archives/` - older notes, kept for reference
 - `.weave_env.example` - placeholder config
+- `personas/` - ancestor configs, historical AI personas
+- `knowledge/` - weight and shape notes, dual rig
+- `dahlia.v2.Modelfile` - Dahlia v2, Gemma base, sanitized base model
+- `Common_Ground_Framework.md` - common ground framework
+- `coherence-metrics.md` - coherence metrics
+- `schema/` - affordance field schema, pergola affordances
+- `docs/` - technical docs: ASDK terminology, council audit, dev workflow, docker setup, autonomy readme, system of systems manifesto
 
 ## What is not here
 
