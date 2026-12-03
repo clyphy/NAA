@@ -65,3 +65,7 @@ Oceti-weave holds the relational dashboard and language docs. NAA holds runnable
 - `native_aios/bin/sunrise-aios` - sunrise wrapper, sanitized
 - `native_aios/bin/wb` - wb wrapper, sanitized
 - `native_aios/daemons/*.service` - heartbeat, memory-compact, substrate-scan services, sanitized
+- `native_aios/cap_engine.py` - capability engine, sanitized
+- `native_aios/us_framework.py` - us framework
+- `native_aios/dahlia-listening.modelfile` - Dahlia-Listening Modelfile
+- `native_aios/persistence/migrations/001_init.sql` - initial migration
