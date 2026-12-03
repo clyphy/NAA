@@ -1,0 +1,52 @@
+[
+  {
+    "persona": "eliza",
+    "proposed_base": "tinydolphin:latest",
+    "status": "draft"
+  },
+  {
+    "persona": "parry",
+    "proposed_base": "stablelm2:1.6b",
+    "status": "draft"
+  },
+  {
+    "persona": "shrdlu",
+    "proposed_base": "qwen2.5:1.5b",
+    "status": "draft"
+  },
+  {
+    "persona": "mycin",
+    "proposed_base": "phi3:mini",
+    "status": "draft"
+  },
+  {
+    "persona": "dendral",
+    "proposed_base": "gemma2:2b",
+    "status": "draft"
+  },
+  {
+    "persona": "cyc",
+    "proposed_base": "granite3.3:2b",
+    "status": "draft"
+  },
+  {
+    "persona": "shakey",
+    "proposed_base": "gemma3:1b",
+    "status": "draft"
+  },
+  {
+    "persona": "backgammon",
+    "proposed_base": "smollm2:latest",
+    "status": "draft"
+  },
+  {
+    "persona": "aaron",
+    "proposed_base": "llama3.2:1b",
+    "status": "draft"
+  },
+  {
+    "persona": "mitsuku",
+    "proposed_base": "(none)",
+    "status": "draft"
+  }
+]
